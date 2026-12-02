@@ -1,0 +1,5 @@
+out/
+/results/
+*.obj
+*.pdb
+*.ilk

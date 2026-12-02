@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  windows:
+    name: MSVC + MASM (x86, x64)
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build x86
+        shell: cmd
+        run: call build.cmd x86
+      - name: Build x64
+        shell: cmd
+        run: call build.cmd x64
+      - name: Run and capture
+        shell: powershell
+        run: .\run.ps1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: results
+          path: results/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: binaries
+          path: out/
