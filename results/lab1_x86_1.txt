@@ -1,0 +1,13 @@
+Platform: x86 (32-bit)
+X = A2 + C1 - D2/2 + K,  K = 0x1254021 (19218465)
+
+A (2 bytes, -32768..32767) = 1200
+C (1 byte, -128..127) = -45
+D (2 bytes, -32768..32767) = 3001
+
+Result of C++ expression: X = 19218120 (0x01253EC8)
+Output from asm module:   X = 19218120 (0x01253EC8)
+Result of procedure calc: X = 19218120 (0x01253EC8)
+Results match.
+
+[exit code: 0]

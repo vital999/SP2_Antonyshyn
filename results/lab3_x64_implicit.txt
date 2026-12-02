@@ -1,0 +1,14 @@
+Implicit linking: CountWords is imported from wordcount.dll via wordcount.lib
+
+Enter a line of text (empty line - exit): Hello world from DLL
+Number of words: 4
+
+Enter a line of text (empty line - exit):    System   programming   lab 3  
+Number of words: 4
+
+Enter a line of text (empty line - exit): one
+Number of words: 1
+
+Enter a line of text (empty line - exit): 
+
+[exit code: 0]

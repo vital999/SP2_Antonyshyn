@@ -1,0 +1,15 @@
+Platform: x86 (32-bit)
+X = A2 + C1 - D2/2 + K,  K = 0x1254021 (19218465)
+
+A (2 bytes, -32768..32767) = 40000
+Value is out of range, try again.
+A (2 bytes, -32768..32767) = 32767
+C (1 byte, -128..127) = 127
+D (2 bytes, -32768..32767) = 32767
+
+Result of C++ expression: X = 19234976 (0x012580A0)
+Output from asm module:   X = 19234976 (0x012580A0)
+Result of procedure calc: X = 19234976 (0x012580A0)
+Results match.
+
+[exit code: 0]

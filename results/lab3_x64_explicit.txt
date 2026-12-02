@@ -1,0 +1,17 @@
+Explicit linking: wordcount.dll is loaded with LoadLibrary at run time
+wordcount.dll loaded at 00007FF968000000, CountWords at 00007FF968002851
+
+Enter a line of text (empty line - exit): Dynamic link library
+Number of words: 3
+
+Enter a line of text (empty line - exit):   a  b   c d 
+Number of words: 4
+
+Enter a line of text (empty line - exit): Windows
+Number of words: 1
+
+Enter a line of text (empty line - exit): 
+
+wordcount.dll unloaded
+
+[exit code: 0]

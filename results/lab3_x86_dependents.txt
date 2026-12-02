@@ -1,0 +1,27 @@
+
+Dump of file out\x86\implicit.exe
+
+File Type: EXECUTABLE IMAGE
+
+  Image has the following dependencies:
+
+    wordcount.dll
+    KERNEL32.dll
+
+Dump of file out\x86\explicit.exe
+
+File Type: EXECUTABLE IMAGE
+
+  Image has the following dependencies:
+
+    KERNEL32.dll
+
+  Summary
+
+        2000 .00cfg
+        6000 .data
+        2000 .fptable
+        2000 .idata
+       1A000 .rdata
+        6000 .reloc
+       F2000 .text

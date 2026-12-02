@@ -1,0 +1,28 @@
+
+Dump of file out\x64\wordcount.dll
+
+File Type: DLL
+
+  Section contains the following exports for wordcount.dll
+
+    00000000 characteristics
+    FFFFFFFF time date stamp
+        0.00 version
+           1 ordinal base
+           1 number of functions
+           1 number of names
+
+    ordinal hint RVA      name
+
+          1    0 00002851 CountWords = @ILT+6220(CountWords)
+
+  Summary
+
+        1000 .00cfg
+        3000 .data
+        1000 .fptable
+        1000 .idata
+        6000 .pdata
+       18000 .rdata
+        2000 .reloc
+       92000 .text

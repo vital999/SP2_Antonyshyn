@@ -1,0 +1,4 @@
+Dynamic link library
+  a  b   c d 
+Windows
+
