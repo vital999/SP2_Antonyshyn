@@ -1,0 +1,55 @@
+Program Ln
+  Declarations (int)
+    Var A
+    Var B
+    Var X
+    Var Y
+  Block
+    Input
+      Var A
+    Input
+      Var B
+    Output
+      Binary +
+        Var A
+        Var B
+    Output
+      Binary -
+        Var A
+        Var B
+    Output
+      Binary *
+        Var A
+        Var B
+    Output
+      Binary /
+        Var A
+        Var B
+    Output
+      Binary %
+        Var A
+        Var B
+    Assign >>
+      Var X
+      Binary +
+        Binary *
+          Binary -
+            Var A
+            Var B
+          Number 10
+        Binary /
+          Binary +
+            Var A
+            Var B
+          Number 10
+    Assign >>
+      Var Y
+      Binary +
+        Var X
+        Binary %
+          Var X
+          Number 10
+    Output
+      Var X
+    Output
+      Var Y

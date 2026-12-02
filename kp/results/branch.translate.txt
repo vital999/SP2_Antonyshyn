@@ -1,0 +1,8 @@
+A01 translator: D:\a\SP2_Antonyshyn\SP2_Antonyshyn\kp\results\branch.a01
+[1] Lexical analysis:  140 tokens, 0 errors -> D:\a\SP2_Antonyshyn\SP2_Antonyshyn\kp\results\branch.lex
+[2] Syntax analysis:   0 errors
+[3] Semantic analysis: 0 errors, 0 warnings
+[4] Code generation:   D:\a\SP2_Antonyshyn\SP2_Antonyshyn\kp\results\branch.c, D:\a\SP2_Antonyshyn\SP2_Antonyshyn\kp\results\branch.ast
+[5] Compilation (cl):  D:\a\SP2_Antonyshyn\SP2_Antonyshyn\kp\results\branch.obj
+[6] Linking:           D:\a\SP2_Antonyshyn\SP2_Antonyshyn\kp\results\branch.exe
+Translation completed successfully.

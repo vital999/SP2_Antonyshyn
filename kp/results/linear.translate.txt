@@ -1,0 +1,8 @@
+A01 translator: D:\a\SP2_Antonyshyn\SP2_Antonyshyn\kp\results\linear.a01
+[1] Lexical analysis:  78 tokens, 0 errors -> D:\a\SP2_Antonyshyn\SP2_Antonyshyn\kp\results\linear.lex
+[2] Syntax analysis:   0 errors
+[3] Semantic analysis: 0 errors, 0 warnings
+[4] Code generation:   D:\a\SP2_Antonyshyn\SP2_Antonyshyn\kp\results\linear.c, D:\a\SP2_Antonyshyn\SP2_Antonyshyn\kp\results\linear.ast
+[5] Compilation (cl):  D:\a\SP2_Antonyshyn\SP2_Antonyshyn\kp\results\linear.obj
+[6] Linking:           D:\a\SP2_Antonyshyn\SP2_Antonyshyn\kp\results\linear.exe
+Translation completed successfully.

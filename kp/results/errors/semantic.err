@@ -1,0 +1,6 @@
+Semantic error (line 3, col 15): variable 'A' is already declared in line 3
+Semantic error (line 3, col 18): variable 'Se' has the same name as the program
+Semantic error (line 6, col 5): undeclared variable 'X'
+Semantic error (line 7, col 12): division by constant zero
+Semantic error (line 8, col 5): 'Se' is the program name, not a variable
+Warning (line 3): variable 'C' is declared but never used

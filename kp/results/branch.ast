@@ -1,0 +1,84 @@
+Program Br
+  Declarations (int)
+    Var A
+    Var B
+    Var C
+    Var M
+  Block
+    Input
+      Var A
+    Input
+      Var B
+    Input
+      Var C
+    If-Then-Else
+      Binary gt
+        Var A
+        Var B
+      If-Then-Else
+        Binary gt
+          Var A
+          Var C
+        Assign >>
+          Var M
+          Var A
+        Assign >>
+          Var M
+          Var C
+      If-Then-Else
+        Binary gt
+          Var B
+          Var C
+        Assign >>
+          Var M
+          Var B
+        Assign >>
+          Var M
+          Var C
+    Output
+      Var M
+    If-Then-Else
+      Binary &&
+        Binary &&
+          Binary eg
+            Var A
+            Var B
+          Binary eg
+            Var A
+            Var C
+        Binary eg
+          Var B
+          Var C
+      Output
+        Number 1
+      Output
+        Number 0
+    If-Then-Else
+      Binary ||
+        Binary ||
+          Binary lt
+            Var A
+            Number 0
+          Binary lt
+            Var B
+            Number 0
+        Binary lt
+          Var C
+          Number 0
+      Output
+        Binary -
+          Number 0
+          Number 1
+      Output
+        Number 0
+    If-Then-Else
+      Not !!
+        Binary lt
+          Var A
+          Binary +
+            Var B
+            Var C
+      Output
+        Number 10
+      Output
+        Number 0

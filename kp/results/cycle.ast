@@ -1,0 +1,62 @@
+Program Cy
+  Declarations (int)
+    Var A
+    Var B
+    Var I
+    Var J
+    Var X
+  Block
+    Input
+      Var A
+    Input
+      Var B
+    Assign >>
+      Var I
+      Var A
+    Repeat-Until
+      Output
+        Binary *
+          Var I
+          Var I
+      Assign >>
+        Var I
+        Binary +
+          Var I
+          Number 1
+      Binary gt
+        Var I
+        Var B
+    Assign >>
+      Var X
+      Number 0
+    Assign >>
+      Var I
+      Number 1
+    Repeat-Until
+      Assign >>
+        Var J
+        Number 1
+      Repeat-Until
+        Assign >>
+          Var X
+          Binary +
+            Var X
+            Number 1
+        Assign >>
+          Var J
+          Binary +
+            Var J
+            Number 1
+        Binary gt
+          Var J
+          Var B
+      Assign >>
+        Var I
+        Binary +
+          Var I
+          Number 1
+      Binary gt
+        Var I
+        Var A
+    Output
+      Var X

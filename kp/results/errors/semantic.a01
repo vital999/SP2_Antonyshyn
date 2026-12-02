@@ -1,0 +1,10 @@
+{ Програма з семантичними помилками }
+program Se;
+var int A, B, A, Se, C;
+begin
+    input A;
+    X >> A + 1;
+    B >> A / 0;
+    Se >> 5;
+    output B % (A - A);
+end

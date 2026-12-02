@@ -1,0 +1,12 @@
+{ Програма з лексичними помилками }
+program Le;
+var int A, Abc, BC, x;
+begin
+    input A;
+    A >> 12a + 5;
+    A > 7;
+    A >> 99999999999;
+    if (A lt 0) & (A gt 5) then output A # 2;
+    output A }
+end
+{ незакритий коментар
