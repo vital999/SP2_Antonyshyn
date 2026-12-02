@@ -78,3 +78,4 @@ foreach ($f in Get-ChildItem -Recurse results\lab45 -Filter *.a01) {
     & "$PWD\out\x64\lab5.exe" $f.FullName 2>&1 | Out-File -Encoding ascii "$dir\$name.lab5.txt"
 }
 Get-ChildItem results
+exit 0
