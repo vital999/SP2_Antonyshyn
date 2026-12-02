@@ -1,0 +1,3 @@
+Syntax analysis of D:\a\SP2_Antonyshyn\SP2_Antonyshyn\results\lab45\linear.a01
+No syntax errors found. The program is syntactically correct.
+Parse tree: D:\a\SP2_Antonyshyn\SP2_Antonyshyn\results\lab45\linear.tree

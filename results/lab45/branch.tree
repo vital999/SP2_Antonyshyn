@@ -1,0 +1,186 @@
+<program>
+|-- program
+|-- Br
+|-- ;
+|-- <declaration>
+|   |-- var
+|   |-- int
+|   |-- <variable-list>
+|   |   |-- A
+|   |   |-- ,
+|   |   |-- B
+|   |   |-- ,
+|   |   |-- C
+|   |   |-- ,
+|   |   `-- M
+|   `-- ;
+`-- <block>
+    |-- begin
+    |-- <input>
+    |   |-- input
+    |   `-- A
+    |-- ;
+    |-- <input>
+    |   |-- input
+    |   `-- B
+    |-- ;
+    |-- <input>
+    |   |-- input
+    |   `-- C
+    |-- ;
+    |-- <if>
+    |   |-- if
+    |   |-- (
+    |   |-- <relation>
+    |   |   |-- A
+    |   |   |-- gt
+    |   |   `-- B
+    |   |-- )
+    |   |-- then
+    |   |-- <if>
+    |   |   |-- if
+    |   |   |-- (
+    |   |   |-- <relation>
+    |   |   |   |-- A
+    |   |   |   |-- gt
+    |   |   |   `-- C
+    |   |   |-- )
+    |   |   |-- then
+    |   |   |-- <assignment>
+    |   |   |   |-- M
+    |   |   |   |-- >>
+    |   |   |   `-- A
+    |   |   |-- else
+    |   |   `-- <assignment>
+    |   |       |-- M
+    |   |       |-- >>
+    |   |       `-- C
+    |   |-- else
+    |   `-- <if>
+    |       |-- if
+    |       |-- (
+    |       |-- <relation>
+    |       |   |-- B
+    |       |   |-- gt
+    |       |   `-- C
+    |       |-- )
+    |       |-- then
+    |       |-- <assignment>
+    |       |   |-- M
+    |       |   |-- >>
+    |       |   `-- B
+    |       |-- else
+    |       `-- <assignment>
+    |           |-- M
+    |           |-- >>
+    |           `-- C
+    |-- ;
+    |-- <output>
+    |   |-- output
+    |   `-- M
+    |-- ;
+    |-- <if>
+    |   |-- if
+    |   |-- (
+    |   |-- <and-expression>
+    |   |   |-- <condition>
+    |   |   |   |-- (
+    |   |   |   |-- <relation>
+    |   |   |   |   |-- A
+    |   |   |   |   |-- eg
+    |   |   |   |   `-- B
+    |   |   |   `-- )
+    |   |   |-- &&
+    |   |   |-- <condition>
+    |   |   |   |-- (
+    |   |   |   |-- <relation>
+    |   |   |   |   |-- A
+    |   |   |   |   |-- eg
+    |   |   |   |   `-- C
+    |   |   |   `-- )
+    |   |   |-- &&
+    |   |   `-- <condition>
+    |   |       |-- (
+    |   |       |-- <relation>
+    |   |       |   |-- B
+    |   |       |   |-- eg
+    |   |       |   `-- C
+    |   |       `-- )
+    |   |-- )
+    |   |-- then
+    |   |-- <output>
+    |   |   |-- output
+    |   |   `-- 1
+    |   |-- else
+    |   `-- <output>
+    |       |-- output
+    |       `-- 0
+    |-- ;
+    |-- <if>
+    |   |-- if
+    |   |-- (
+    |   |-- <logical-expression>
+    |   |   |-- <condition>
+    |   |   |   |-- (
+    |   |   |   |-- <relation>
+    |   |   |   |   |-- A
+    |   |   |   |   |-- lt
+    |   |   |   |   `-- 0
+    |   |   |   `-- )
+    |   |   |-- ||
+    |   |   |-- <condition>
+    |   |   |   |-- (
+    |   |   |   |-- <relation>
+    |   |   |   |   |-- B
+    |   |   |   |   |-- lt
+    |   |   |   |   `-- 0
+    |   |   |   `-- )
+    |   |   |-- ||
+    |   |   `-- <condition>
+    |   |       |-- (
+    |   |       |-- <relation>
+    |   |       |   |-- C
+    |   |       |   |-- lt
+    |   |       |   `-- 0
+    |   |       `-- )
+    |   |-- )
+    |   |-- then
+    |   |-- <output>
+    |   |   |-- output
+    |   |   `-- <arithmetic-expression>
+    |   |       |-- 0
+    |   |       |-- -
+    |   |       `-- 1
+    |   |-- else
+    |   `-- <output>
+    |       |-- output
+    |       `-- 0
+    |-- ;
+    |-- <if>
+    |   |-- if
+    |   |-- (
+    |   |-- <not>
+    |   |   |-- !!
+    |   |   |-- (
+    |   |   |-- <relation>
+    |   |   |   |-- A
+    |   |   |   |-- lt
+    |   |   |   `-- <factor>
+    |   |   |       |-- (
+    |   |   |       |-- <arithmetic-expression>
+    |   |   |       |   |-- B
+    |   |   |       |   |-- +
+    |   |   |       |   `-- C
+    |   |   |       `-- )
+    |   |   `-- )
+    |   |-- )
+    |   |-- then
+    |   |-- <output>
+    |   |   |-- output
+    |   |   `-- 10
+    |   |-- else
+    |   `-- <output>
+    |       |-- output
+    |       `-- 0
+    |-- ;
+    `-- end

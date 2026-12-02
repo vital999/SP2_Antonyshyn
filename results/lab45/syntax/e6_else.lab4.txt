@@ -1,0 +1,3 @@
+Lexical analysis of D:\a\SP2_Antonyshyn\SP2_Antonyshyn\results\lab45\syntax\e6_else.a01
+Tokens: 26, identifiers: 2, constants: 2, errors: 0
+Output: D:\a\SP2_Antonyshyn\SP2_Antonyshyn\results\lab45\syntax\e6_else.lex, D:\a\SP2_Antonyshyn\SP2_Antonyshyn\results\lab45\syntax\e6_else.err

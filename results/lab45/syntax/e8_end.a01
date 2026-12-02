@@ -1,0 +1,7 @@
+{ Пропущено end }
+program Eh;
+var int A;
+begin
+    input A;
+    output A;
+

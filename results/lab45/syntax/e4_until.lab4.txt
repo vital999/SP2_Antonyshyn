@@ -1,0 +1,3 @@
+Lexical analysis of D:\a\SP2_Antonyshyn\SP2_Antonyshyn\results\lab45\syntax\e4_until.a01
+Tokens: 28, identifiers: 2, constants: 3, errors: 0
+Output: D:\a\SP2_Antonyshyn\SP2_Antonyshyn\results\lab45\syntax\e4_until.lex, D:\a\SP2_Antonyshyn\SP2_Antonyshyn\results\lab45\syntax\e4_until.err

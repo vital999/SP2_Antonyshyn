@@ -1,0 +1,7 @@
+Syntax analysis of D:\a\SP2_Antonyshyn\SP2_Antonyshyn\results\lab45\syntax\e9_multi.a01
+  Syntax error (line 3, col 14): ';' or ',' expected, found 'C'
+  Syntax error (line 6, col 13): operand (variable, number or '(') expected, found '*'
+  Syntax error (line 7, col 14): ')' expected, found ';'
+  Syntax error (line 10, col 5): ';' expected, found 'until'
+  Syntax error (line 11, col 8): '(' expected, found 'A'
+Syntax errors: 5

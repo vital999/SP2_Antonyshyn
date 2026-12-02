@@ -1,0 +1,122 @@
+<program>
+|-- program
+|-- Cy
+|-- ;
+|-- <declaration>
+|   |-- var
+|   |-- int
+|   |-- <variable-list>
+|   |   |-- A
+|   |   |-- ,
+|   |   |-- B
+|   |   |-- ,
+|   |   |-- I
+|   |   |-- ,
+|   |   |-- J
+|   |   |-- ,
+|   |   `-- X
+|   `-- ;
+`-- <block>
+    |-- begin
+    |-- <input>
+    |   |-- input
+    |   `-- A
+    |-- ;
+    |-- <input>
+    |   |-- input
+    |   `-- B
+    |-- ;
+    |-- <assignment>
+    |   |-- I
+    |   |-- >>
+    |   `-- A
+    |-- ;
+    |-- <repeat>
+    |   |-- repeat
+    |   |-- <output>
+    |   |   |-- output
+    |   |   `-- <term>
+    |   |       |-- I
+    |   |       |-- *
+    |   |       `-- I
+    |   |-- ;
+    |   |-- <assignment>
+    |   |   |-- I
+    |   |   |-- >>
+    |   |   `-- <arithmetic-expression>
+    |   |       |-- I
+    |   |       |-- +
+    |   |       `-- 1
+    |   |-- ;
+    |   |-- until
+    |   |-- (
+    |   |-- <relation>
+    |   |   |-- I
+    |   |   |-- gt
+    |   |   `-- B
+    |   `-- )
+    |-- ;
+    |-- <assignment>
+    |   |-- X
+    |   |-- >>
+    |   `-- 0
+    |-- ;
+    |-- <assignment>
+    |   |-- I
+    |   |-- >>
+    |   `-- 1
+    |-- ;
+    |-- <repeat>
+    |   |-- repeat
+    |   |-- <assignment>
+    |   |   |-- J
+    |   |   |-- >>
+    |   |   `-- 1
+    |   |-- ;
+    |   |-- <repeat>
+    |   |   |-- repeat
+    |   |   |-- <assignment>
+    |   |   |   |-- X
+    |   |   |   |-- >>
+    |   |   |   `-- <arithmetic-expression>
+    |   |   |       |-- X
+    |   |   |       |-- +
+    |   |   |       `-- 1
+    |   |   |-- ;
+    |   |   |-- <assignment>
+    |   |   |   |-- J
+    |   |   |   |-- >>
+    |   |   |   `-- <arithmetic-expression>
+    |   |   |       |-- J
+    |   |   |       |-- +
+    |   |   |       `-- 1
+    |   |   |-- ;
+    |   |   |-- until
+    |   |   |-- (
+    |   |   |-- <relation>
+    |   |   |   |-- J
+    |   |   |   |-- gt
+    |   |   |   `-- B
+    |   |   `-- )
+    |   |-- ;
+    |   |-- <assignment>
+    |   |   |-- I
+    |   |   |-- >>
+    |   |   `-- <arithmetic-expression>
+    |   |       |-- I
+    |   |       |-- +
+    |   |       `-- 1
+    |   |-- ;
+    |   |-- until
+    |   |-- (
+    |   |-- <relation>
+    |   |   |-- I
+    |   |   |-- gt
+    |   |   `-- A
+    |   `-- )
+    |-- ;
+    |-- <output>
+    |   |-- output
+    |   `-- X
+    |-- ;
+    `-- end

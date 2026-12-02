@@ -1,0 +1,8 @@
+{ Пропущено операнд }
+program Ee;
+var int A, B;
+begin
+    input A;
+    B >> A + ;
+    output B;
+end

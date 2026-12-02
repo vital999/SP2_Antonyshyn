@@ -1,0 +1,3 @@
+Syntax analysis of D:\a\SP2_Antonyshyn\SP2_Antonyshyn\results\lab45\syntax\e4_until.a01
+  Syntax error (line 8, col 11): '(' expected, found 'I'
+Syntax errors: 1

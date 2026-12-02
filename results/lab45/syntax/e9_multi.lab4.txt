@@ -1,0 +1,3 @@
+Lexical analysis of D:\a\SP2_Antonyshyn\SP2_Antonyshyn\results\lab45\syntax\e9_multi.a01
+Tokens: 50, identifiers: 4, constants: 3, errors: 0
+Output: D:\a\SP2_Antonyshyn\SP2_Antonyshyn\results\lab45\syntax\e9_multi.lex, D:\a\SP2_Antonyshyn\SP2_Antonyshyn\results\lab45\syntax\e9_multi.err

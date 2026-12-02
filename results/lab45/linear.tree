@@ -1,0 +1,107 @@
+<program>
+|-- program
+|-- Ln
+|-- ;
+|-- <declaration>
+|   |-- var
+|   |-- int
+|   |-- <variable-list>
+|   |   |-- A
+|   |   |-- ,
+|   |   |-- B
+|   |   |-- ,
+|   |   |-- X
+|   |   |-- ,
+|   |   `-- Y
+|   `-- ;
+`-- <block>
+    |-- begin
+    |-- <input>
+    |   |-- input
+    |   `-- A
+    |-- ;
+    |-- <input>
+    |   |-- input
+    |   `-- B
+    |-- ;
+    |-- <output>
+    |   |-- output
+    |   `-- <arithmetic-expression>
+    |       |-- A
+    |       |-- +
+    |       `-- B
+    |-- ;
+    |-- <output>
+    |   |-- output
+    |   `-- <arithmetic-expression>
+    |       |-- A
+    |       |-- -
+    |       `-- B
+    |-- ;
+    |-- <output>
+    |   |-- output
+    |   `-- <term>
+    |       |-- A
+    |       |-- *
+    |       `-- B
+    |-- ;
+    |-- <output>
+    |   |-- output
+    |   `-- <term>
+    |       |-- A
+    |       |-- /
+    |       `-- B
+    |-- ;
+    |-- <output>
+    |   |-- output
+    |   `-- <term>
+    |       |-- A
+    |       |-- %
+    |       `-- B
+    |-- ;
+    |-- <assignment>
+    |   |-- X
+    |   |-- >>
+    |   `-- <arithmetic-expression>
+    |       |-- <term>
+    |       |   |-- <factor>
+    |       |   |   |-- (
+    |       |   |   |-- <arithmetic-expression>
+    |       |   |   |   |-- A
+    |       |   |   |   |-- -
+    |       |   |   |   `-- B
+    |       |   |   `-- )
+    |       |   |-- *
+    |       |   `-- 10
+    |       |-- +
+    |       `-- <term>
+    |           |-- <factor>
+    |           |   |-- (
+    |           |   |-- <arithmetic-expression>
+    |           |   |   |-- A
+    |           |   |   |-- +
+    |           |   |   `-- B
+    |           |   `-- )
+    |           |-- /
+    |           `-- 10
+    |-- ;
+    |-- <assignment>
+    |   |-- Y
+    |   |-- >>
+    |   `-- <arithmetic-expression>
+    |       |-- X
+    |       |-- +
+    |       `-- <term>
+    |           |-- X
+    |           |-- %
+    |           `-- 10
+    |-- ;
+    |-- <output>
+    |   |-- output
+    |   `-- X
+    |-- ;
+    |-- <output>
+    |   |-- output
+    |   `-- Y
+    |-- ;
+    `-- end

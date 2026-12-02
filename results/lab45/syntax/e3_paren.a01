@@ -1,0 +1,8 @@
+{ Незакрита дужка у виразі }
+program Ec;
+var int A, B;
+begin
+    input A;
+    B >> (A + 1 * 2;
+    output B;
+end

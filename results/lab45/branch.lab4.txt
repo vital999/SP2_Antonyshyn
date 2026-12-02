@@ -1,0 +1,3 @@
+Lexical analysis of D:\a\SP2_Antonyshyn\SP2_Antonyshyn\results\lab45\branch.a01
+Tokens: 140, identifiers: 5, constants: 3, errors: 0
+Output: D:\a\SP2_Antonyshyn\SP2_Antonyshyn\results\lab45\branch.lex, D:\a\SP2_Antonyshyn\SP2_Antonyshyn\results\lab45\branch.err

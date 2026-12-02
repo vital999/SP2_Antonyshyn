@@ -1,0 +1,11 @@
+Lexical error (line 3, col 12): identifier 'Abc' is longer than 2 characters
+Lexical error (line 3, col 17): identifier 'BC': the second character must be a lowercase letter
+Lexical error (line 3, col 21): unknown word 'x' (identifiers must start with an uppercase letter)
+Lexical error (line 6, col 10): invalid number '12a'
+Lexical error (line 7, col 7): '>' must be followed by '>' (operation >>)
+Lexical error (line 8, col 10): constant 99999999999 is out of range of int (32 bits)
+Lexical error (line 9, col 17): '&' must be followed by '&' (operation &&)
+Lexical error (line 9, col 42): illegal character '#'
+Lexical error (line 10, col 14): '}' without '{'
+Lexical error (line 12, col 1): unterminated comment: '}' expected
+Syntax analysis was not performed.

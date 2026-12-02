@@ -1,0 +1,3 @@
+Syntax analysis of D:\a\SP2_Antonyshyn\SP2_Antonyshyn\results\lab45\syntax\e6_else.a01
+  Syntax error (line 6, col 32): statement expected, found 'else'
+Syntax errors: 1

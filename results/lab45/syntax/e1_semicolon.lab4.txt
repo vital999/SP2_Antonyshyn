@@ -1,0 +1,3 @@
+Lexical analysis of D:\a\SP2_Antonyshyn\SP2_Antonyshyn\results\lab45\syntax\e1_semicolon.a01
+Tokens: 22, identifiers: 3, constants: 1, errors: 0
+Output: D:\a\SP2_Antonyshyn\SP2_Antonyshyn\results\lab45\syntax\e1_semicolon.lex, D:\a\SP2_Antonyshyn\SP2_Antonyshyn\results\lab45\syntax\e1_semicolon.err

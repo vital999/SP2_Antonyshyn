@@ -1,0 +1,13 @@
+Lexical analysis of D:\a\SP2_Antonyshyn\SP2_Antonyshyn\results\lab45\lexerr.a01
+Tokens: 53, identifiers: 2, constants: 4, errors: 10
+  line 3, col 12: identifier 'Abc' is longer than 2 characters
+  line 3, col 17: identifier 'BC': the second character must be a lowercase letter
+  line 3, col 21: unknown word 'x' (identifiers must start with an uppercase letter)
+  line 6, col 10: invalid number '12a'
+  line 7, col 7: '>' must be followed by '>' (operation >>)
+  line 8, col 10: constant 99999999999 is out of range of int (32 bits)
+  line 9, col 17: '&' must be followed by '&' (operation &&)
+  line 9, col 42: illegal character '#'
+  line 10, col 14: '}' without '{'
+  line 12, col 1: unterminated comment: '}' expected
+Output: D:\a\SP2_Antonyshyn\SP2_Antonyshyn\results\lab45\lexerr.lex, D:\a\SP2_Antonyshyn\SP2_Antonyshyn\results\lab45\lexerr.err
