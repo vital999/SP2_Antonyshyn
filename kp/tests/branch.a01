@@ -1,0 +1,18 @@
+{ Алгоритм з розгалуженням }
+program Br;
+var int A, B, C, M;
+begin
+    input A;
+    input B;
+    input C;
+    { вкладений умовний оператор: найбільше з трьох чисел }
+    if (A gt B) then
+        if (A gt C) then M >> A else M >> C
+    else
+        if (B gt C) then M >> B else M >> C;
+    output M;
+    { прості умовні оператори }
+    if ((A eg B) && (A eg C) && (B eg C)) then output 1 else output 0;
+    if ((A lt 0) || (B lt 0) || (C lt 0)) then output 0 - 1 else output 0;
+    if (!!(A lt (B + C))) then output 10 else output 0;
+end

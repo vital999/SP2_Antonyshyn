@@ -1,0 +1,13 @@
+{ Кілька помилок: аналіз продовжується після кожної }
+program Ei;
+var int A, B C;
+begin
+    input A;
+    B >> A +* 2;
+    output (A;
+    repeat
+        A >> A - 1
+    until (A lt 0);
+    if A gt B then output A;
+    output B;
+end

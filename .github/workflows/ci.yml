@@ -29,3 +29,20 @@ jobs:
         with:
           name: binaries
           path: out/
+  kursova:
+    name: Курсовий проєкт - транслятор A01
+    runs-on: windows-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: kp
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build translator, translate and run tests
+        shell: cmd
+        run: call build.cmd
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kp-results
+          path: kp/results/

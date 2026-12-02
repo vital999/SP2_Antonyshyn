@@ -14,3 +14,7 @@
 Збирання (Developer Command Prompt не потрібен): `build.cmd x86` і `build.cmd x64`.
 Запуск з тестовими даними та знімок вікна MessageBox: `powershell -File run.ps1`.
 CI (GitHub Actions, windows-latest) збирає обидві платформи і зберігає протоколи запуску в артефакті `results`.
+
+## Курсовий проєкт
+
+Тека `kp` - курсовий проєкт «Розробка транслятора з вхідної мови програмування» (мова A01, транслятор у C). Опис - `kp/README.md`.
