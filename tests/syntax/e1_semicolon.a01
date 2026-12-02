@@ -1,0 +1,8 @@
+{ Пропущено ; після оператора }
+program Ea;
+var int A, B;
+begin
+    input A
+    B >> A * 2;
+    output B;
+end

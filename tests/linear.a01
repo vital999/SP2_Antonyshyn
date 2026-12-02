@@ -1,0 +1,16 @@
+{ Лінійний алгоритм }
+program Ln;
+var int A, B, X, Y;
+begin
+    input A;
+    input B;
+    output A + B;
+    output A - B;
+    output A * B;
+    output A / B;
+    output A % B;
+    X >> (A - B) * 10 + (A + B) / 10;
+    Y >> X + X % 10;
+    output X;
+    output Y;
+end

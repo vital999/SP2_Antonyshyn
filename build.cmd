@@ -27,4 +27,8 @@ cl %CFLAGS% lab3\explicit.cpp /Fe%OUT%\explicit.exe || exit /b 1
 
 dumpbin /nologo /exports %OUT%\wordcount.dll > %OUT%\wordcount_exports.txt
 dumpbin /nologo /dependents %OUT%\implicit.exe %OUT%\explicit.exe > %OUT%\dependents.txt
+echo === Lab 4-5 (%ARCH%)
+cl %CFLAGS% lab4\lexer.cpp lab4\main.cpp /Fe%OUT%\lab4.exe || exit /b 1
+cl %CFLAGS% /Ilab4 lab4\lexer.cpp lab5\parser.cpp lab5\main.cpp /Fe%OUT%\lab5.exe || exit /b 1
+
 echo Build %ARCH% OK

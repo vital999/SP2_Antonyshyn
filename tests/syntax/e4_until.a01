@@ -1,0 +1,10 @@
+{ Умова until без дужок }
+program Ed;
+var int I;
+begin
+    I >> 0;
+    repeat
+        I >> I + 1;
+    until I gt 5;
+    output I;
+end

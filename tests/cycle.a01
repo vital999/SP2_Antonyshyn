@@ -1,0 +1,25 @@
+{ Циклічний алгоритм }
+program Cy;
+var int A, B, I, J, X;
+begin
+    input A;
+    input B;
+    { простий цикл: квадрати чисел від A до B }
+    I >> A;
+    repeat
+        output I * I;
+        I >> I + 1;
+    until (I gt B);
+    { вкладений цикл: X = A * B }
+    X >> 0;
+    I >> 1;
+    repeat
+        J >> 1;
+        repeat
+            X >> X + 1;
+            J >> J + 1;
+        until (J gt B);
+        I >> I + 1;
+    until (I gt A);
+    output X;
+end

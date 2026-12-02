@@ -1,0 +1,8 @@
+{ Немає операції порівняння в умові }
+program Eg;
+var int A, B;
+begin
+    input A;
+    input B;
+    if (A + B) then output A;
+end

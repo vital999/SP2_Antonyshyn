@@ -67,4 +67,14 @@ foreach ($arch in 'x86', 'x64') {
     Copy-Item "$bin\wordcount_exports.txt" "results\lab3_${arch}_exports.txt"
     Copy-Item "$bin\dependents.txt" "results\lab3_${arch}_dependents.txt"
 }
+# ЛР4-5: лексичний і синтаксичний аналіз тестових програм мовою A01 (збірка x64)
+New-Item -ItemType Directory -Force results\lab45 | Out-Null
+Copy-Item -Recurse -Force tests\* results\lab45\
+foreach ($f in Get-ChildItem -Recurse results\lab45 -Filter *.a01) {
+    $name = [IO.Path]::GetFileNameWithoutExtension($f.Name)
+    $dir = $f.DirectoryName
+    & "$PWD\out\x64\lab4.exe" $f.FullName 2>&1 | Out-File -Encoding ascii "$dir\$name.lab4.txt"
+    Copy-Item "$dir\$name.err" "$dir\$name.lexerr"
+    & "$PWD\out\x64\lab5.exe" $f.FullName 2>&1 | Out-File -Encoding ascii "$dir\$name.lab5.txt"
+}
 Get-ChildItem results

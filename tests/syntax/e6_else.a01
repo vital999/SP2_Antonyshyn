@@ -1,0 +1,7 @@
+{ Крапка з комою перед else }
+program Ef;
+var int A;
+begin
+    input A;
+    if (A gt 0) then output 1; else output 0;
+end

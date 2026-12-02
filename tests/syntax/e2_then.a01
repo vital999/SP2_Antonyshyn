@@ -1,0 +1,7 @@
+{ Пропущено then }
+program Eb;
+var int A;
+begin
+    input A;
+    if (A gt 0) output A;
+end
