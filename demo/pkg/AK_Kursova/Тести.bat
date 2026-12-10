@@ -8,9 +8,9 @@ dir /b tests\t*.as
 :menu
 echo.
 set "N="
-set /p N=Номер тесту (1..20, 0 - вихід):
+set /p N=Номер тесту (1..20; 0 або Enter - вихід): 
 if "%N%"=="0" goto end
-if "%N%"=="" goto menu
+if "%N%"=="" goto end
 set "T="
 if %N% LSS 10 (for %%f in (tests\t0%N%_*.as) do set "T=%%~nf") else (for %%f in (tests\t%N%_*.as) do set "T=%%~nf")
 if not defined T goto menu

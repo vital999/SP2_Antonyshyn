@@ -18,7 +18,7 @@ echo  4 - lexical.a01  (лексичні помилки)
 echo  5 - syntax.a01   (синтаксичні помилки)
 echo  6 - semantic.a01 (семантичні помилки)
 echo  7 - Мій_приклад.a01 (можна змінити в Блокноті)
-echo  0 - вихід
+echo  0 або Enter - вихід
 set "N="
 set /p N=Ваш вибір:
 set "B="
@@ -30,6 +30,7 @@ if "%N%"=="5" copy /y tests\errors\syntax.a01 work\syntax.a01 >nul & set "B=synt
 if "%N%"=="6" copy /y tests\errors\semantic.a01 work\semantic.a01 >nul & set "B=semantic"
 if "%N%"=="7" copy /y "Мій_приклад.a01" work\my.a01 >nul & set "B=my"
 if "%N%"=="0" goto end
+if "%N%"=="" goto end
 if not defined B goto menu
 for %%e in (lex err ast c obj exe cc.log) do if exist work\%B%.%%e del work\%B%.%%e
 echo.

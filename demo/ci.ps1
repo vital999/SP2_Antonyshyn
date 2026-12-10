@@ -19,7 +19,7 @@ function RunBat([string]$rel, [string]$name, [string[]]$inputs = @(), [string]$e
     $in = Join-Path $logs "$name.in.txt"
     $out = Join-Path $logs "$name.txt"
     [IO.File]::WriteAllText($in, (($inputs + @('', '', '')) -join "`r`n"))
-    cmd /c "chcp 65001 >nul & `"$bat`" $extra < `"$in`" > `"$out`" 2>&1"
+    cmd /c "chcp 65001 >nul & call `"$bat`" $extra < `"$in`" > `"$out`" 2>&1"
     $code = $LASTEXITCODE
     Write-Host "==== $name (exit $code)"
     Get-Content -Encoding UTF8 $out | ForEach-Object { Write-Host $_ }
