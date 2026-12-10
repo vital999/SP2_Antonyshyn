@@ -1,0 +1,27 @@
+name: Demo package check
+
+on:
+  push:
+    paths: ['demo/**', '.github/workflows/demo.yml']
+  workflow_dispatch:
+
+jobs:
+  demo:
+    name: Демонстраційні bat-файли (Windows)
+    runs-on: windows-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Скласти теку Demo, зібрати і запустити сценарії
+        shell: pwsh
+        run: .\demo\ci.ps1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: demo-logs
+          path: demo-logs/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: demo-bin
+          path: demo-bin/

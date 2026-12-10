@@ -1,0 +1,13 @@
+{ Мій приклад: сума чисел від 1 до N (можна змінити й запустити ще раз) }
+program My;
+var int N, S, I;
+begin
+    input N;
+    S >> 0;
+    I >> 1;
+    repeat
+        S >> S + I;
+        I >> I + 1;
+    until (I gt N);
+    output S;
+end
