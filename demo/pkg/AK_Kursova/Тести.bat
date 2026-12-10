@@ -8,7 +8,13 @@ dir /b tests\t*.as
 :menu
 echo.
 set "N="
+if not "%~1"=="" goto preset
 set /p N=Номер тесту (1..20; 0 або Enter - вихід): 
+goto chosen
+:preset
+set "N=%~1"
+set NOPAUSE=1
+:chosen
 if "%N%"=="0" goto end
 if "%N%"=="" goto end
 set "T="

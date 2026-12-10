@@ -9,7 +9,8 @@ echo [Java 21 - для КЗП ЛР1-5]
 call _tools\javachk.bat && (java -version 2>&1 | findstr /i /c:" version ") || set OK=0
 echo.
 echo [Python 3.11+ - для КЗП ЛР6-7]
-call _tools\findpy.bat && %PY% --version || set OK=0
+call _tools\findpy.bat || set OK=0
+if defined PY %PY% --version
 echo.
 echo [.NET 8 SDK - для ІПЗ]
 where dotnet >nul 2>nul || goto nodotnet

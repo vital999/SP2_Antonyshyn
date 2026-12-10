@@ -20,7 +20,13 @@ echo  6 - semantic.a01 (семантичні помилки)
 echo  7 - Мій_приклад.a01 (можна змінити в Блокноті)
 echo  0 або Enter - вихід
 set "N="
-set /p N=Ваш вибір:
+if not "%~1"=="" goto preset
+set /p N=Ваш вибір: 
+goto chosen
+:preset
+set "N=%~1"
+set NOPAUSE=1
+:chosen
 set "B="
 if "%N%"=="1" copy /y tests\linear.a01 work\linear.a01 >nul & set "B=linear"
 if "%N%"=="2" copy /y tests\branch.a01 work\branch.a01 >nul & set "B=branch"

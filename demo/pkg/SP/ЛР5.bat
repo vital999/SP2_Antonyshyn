@@ -19,7 +19,13 @@ echo  7 - tests\syntax\e9_multi.a01     (кілька помилок)
 echo  8 - Мій_приклад.a01 (можна змінити в Блокноті)
 echo  0 або Enter - вихід
 set "N="
-set /p N=Оберіть файл:
+if not "%~1"=="" goto preset
+set /p N=Оберіть файл: 
+goto chosen
+:preset
+set "N=%~1"
+set NOPAUSE=1
+:chosen
 set "F="
 if "%N%"=="1" set "F=tests\linear.a01"
 if "%N%"=="2" set "F=tests\branch.a01"

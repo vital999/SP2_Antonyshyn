@@ -33,17 +33,17 @@ if ((RunBat 'AK_Kursova\Зібрати.bat' 'ak_build') -ne 0) { $fail += 'ak_bu
 RunBat 'SP\ЛР1_x86.bat' 'sp_lr1_x86' @('1200', '-45', '3001') | Out-Null
 RunBat 'SP\ЛР1_x64.bat' 'sp_lr1_x64' @('40000', '32767', '127', '32767') | Out-Null
 RunBat 'SP\ЛР3.bat' 'sp_lr3' @('Hello world from DLL', '', 'a  b   c d', '') | Out-Null
-RunBat 'SP\ЛР4.bat' 'sp_lr4_linear' @('1') | Out-Null
-RunBat 'SP\ЛР4.bat' 'sp_lr4_lexerr' @('4') | Out-Null
-RunBat 'SP\ЛР5.bat' 'sp_lr5_multi' @('7') | Out-Null
-RunBat 'SP\ЛР5.bat' 'sp_lr5_my' @('8') | Out-Null
-RunBat 'SP_Kursova\Транслятор.bat' 'kp_linear' @('1', '17', '5') | Out-Null
-RunBat 'SP_Kursova\Транслятор.bat' 'kp_semantic' @('6') | Out-Null
-RunBat 'SP_Kursova\Транслятор.bat' 'kp_my' @('7', '10') | Out-Null
+RunBat 'SP\ЛР4.bat' 'sp_lr4_linear' @() '1' | Out-Null
+RunBat 'SP\ЛР4.bat' 'sp_lr4_lexerr' @() '4' | Out-Null
+RunBat 'SP\ЛР5.bat' 'sp_lr5_multi' @() '7' | Out-Null
+RunBat 'SP\ЛР5.bat' 'sp_lr5_my' @() '8' | Out-Null
+RunBat 'SP_Kursova\Транслятор.bat' 'kp_linear' @('17', '5') '1' | Out-Null
+RunBat 'SP_Kursova\Транслятор.bat' 'kp_semantic' @() '6' | Out-Null
+RunBat 'SP_Kursova\Транслятор.bat' 'kp_my' @('10') '7' | Out-Null
 RunBat 'AK_Kursova\Множення.bat' 'ak_mult' @() '123 456' | Out-Null
 RunBat 'AK_Kursova\Множення.bat' 'ak_mult_max' @('32767', '32767') | Out-Null
-RunBat 'AK_Kursova\Тести.bat' 'ak_t07' @('7') | Out-Null
-RunBat 'AK_Kursova\Тести.bat' 'ak_t15' @('15') | Out-Null
+RunBat 'AK_Kursova\Тести.bat' 'ak_t07' @() '7' | Out-Null
+RunBat 'AK_Kursova\Тести.bat' 'ak_t15' @() '15' | Out-Null
 RunBat 'AK_Kursova\Помилки.bat' 'ak_errors' | Out-Null
 
 foreach ($f in 'SP\bin\x64\lab4.exe', 'SP\bin\x86\lab1_x86.exe', 'SP_Kursova\bin\a01c.exe', 'SP_Kursova\work\linear.exe', 'AK_Kursova\bin\asm.exe', 'AK_Kursova\bin\sim.exe') {
